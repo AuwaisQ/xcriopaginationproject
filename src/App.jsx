@@ -26,7 +26,7 @@ function App() {
 
   // Pagination bounds and slicing
   const rowsPerPage = 10;
-  const totalPages = Math.ceil(employees.length / rowsPerPage);
+  const totalPages = Math.max(1, Math.ceil(employees.length / rowsPerPage));
 
   // Slice the employee array for the active page
   const currentRows = employees.slice(
